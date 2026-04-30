@@ -20,3 +20,6 @@ class Student
 int main()
 {
     Student student1;
+    student1.NIM = 2024;
+    student1.Name = "Sule";
+    student1.Grade = 75.5;
