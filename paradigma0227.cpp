@@ -36,3 +36,15 @@ int main()
 
     cout << "Production Date: ";
     cin >> electronics.productionDate;
+
+    cout << "\nEnter Non-Electronics Product Details" << endl;
+    cout << "Name: ";
+    cin >> nonElectronics.name;
+
+    cout << "Quantity: ";
+    cin >> nonElectronics.quantity;
+
+    nonElectronics.category = "non-electronics";
+
+    cout << "Production Date: ";
+    cin >> nonElectronics.productionDate;
