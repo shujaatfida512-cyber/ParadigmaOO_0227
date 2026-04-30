@@ -8,4 +8,11 @@ class Student
         int NIM;
         string Name;
         float Grade;
+        
+        void display()
+        {
+            cout << "NIM: " << NIM << endl;
+            cout << "Name: " << Name << endl;
+            cout << "Grade: " << Grade << endl;
+        }
 }
