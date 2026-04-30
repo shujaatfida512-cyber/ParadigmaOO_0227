@@ -31,4 +31,8 @@ int main()
 
     cout << "Quantity: ";
     cin >> electronics.quantity;
-    
+
+    electronics.category = "electronics";
+
+    cout << "Production Date: ";
+    cin >> electronics.productionDate;
