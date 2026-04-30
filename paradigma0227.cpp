@@ -7,3 +7,13 @@ public:
     int quantity;
     string category;
     string productionDate;
+     void displayProduct()
+    {
+        cout << "\nProduct Information" << endl;
+        cout << "Name: " << name << endl;
+        cout << "Quantity: " << quantity << endl;
+        cout << "Category: " << category << endl;
+        cout << "Production Date: " << productionDate << endl;
+        cout << "--------------------------" << endl;
+    }
+};
