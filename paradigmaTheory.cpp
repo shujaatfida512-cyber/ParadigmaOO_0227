@@ -16,3 +16,7 @@ class Student
             cout << "Grade: " << Grade << endl;
         }
 };
+
+int main()
+{
+    Student student1;
