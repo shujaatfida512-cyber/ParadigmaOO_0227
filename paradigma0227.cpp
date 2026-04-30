@@ -24,3 +24,11 @@ int main()
 
     Product electronics;
     Product nonElectronics;
+
+     cout << "Enter Electronics Product Details" << endl;
+    cout << "Name: ";
+    cin >> electronics.name;
+
+    cout << "Quantity: ";
+    cin >> electronics.quantity;
+    
