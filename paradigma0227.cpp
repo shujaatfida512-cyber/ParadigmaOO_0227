@@ -48,3 +48,10 @@ int main()
 
     cout << "Production Date: ";
     cin >> nonElectronics.productionDate;
+
+     cout << "\nStored Product Data" << endl;
+    electronics.displayProduct();
+    nonElectronics.displayProduct();
+
+    return 0;
+}
