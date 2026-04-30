@@ -23,3 +23,8 @@ int main()
     student1.NIM = 2024;
     student1.Name = "Sule";
     student1.Grade = 75.5;
+
+    student1.display();
+
+    return 0;
+}
