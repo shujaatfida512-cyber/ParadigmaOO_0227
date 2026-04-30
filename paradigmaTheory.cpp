@@ -15,4 +15,4 @@ class Student
             cout << "Name: " << Name << endl;
             cout << "Grade: " << Grade << endl;
         }
-}
+};
