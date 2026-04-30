@@ -17,3 +17,10 @@ public:
         cout << "--------------------------" << endl;
     }
 };
+
+int main()
+{
+    cout << "Product Management System\n" << endl;
+
+    Product electronics;
+    Product nonElectronics;
